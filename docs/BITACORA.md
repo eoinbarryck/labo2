@@ -205,6 +205,10 @@ empeora en los 5 folds (−0.006 −0.001 −0.010 −0.011 −0.009); optimista
 Las categóricas originales aportan más que su versión resumida en un número: el modelo usa Breed1 y State
 también solas y combinadas con otras columnas, no solo como pareja.
 
+Nota final (2026-12-02): el usuario se queda con el 58 (0.4301 ± 0.0153) como versión final. El 57 (red de imágenes
+ajustada en Kaggle) no se midió: la v1 tardó horas en Kaggle y no terminó; la v2 (fotos en memoria, 2 por mascota, 160 px)
+quedó en kaggle/lab2_cnn_finetune sin correr.
+
 Nota v2-29: dos TruncatedSVD(32, random_state=42) por fold (imagen img_feat_* y texto w2v_*), ajustados en el train
 del fold; columna img_txt_cos = coseno fila a fila entre las dos proyecciones. Δ por fold: −0.009 −0.003 −0.005
 +0.003 −0.010. Empeora en 4/5: se DESCARTA. Padre sigue siendo 22.
